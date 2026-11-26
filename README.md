@@ -46,9 +46,18 @@ Plataforma SaaS multi-tenant para rotina de clínicas: agendamentos, precificaç
 
 ### 2. [Soma](https://github.com/joaoaquino-dev/soma) — Planejamento Financeiro Pessoal Mensal
 Aplicação de gestão orçamentária pessoal em uso diário real há meses. Gerencia rendas fixas/variáveis, faturas de cartão com projeção de parcelas para 6 meses e transição automática entre meses.
-- **Diferencial de Engenharia:** Sincronização multi-dispositivo com prevenção de conflitos via controle de versão atômico (`save_finance_month` em PL/pgSQL). Conta com **15 testes automatizados** cobrindo regras financeiras puras e salvamento assíncrono.
+- **Diferencial de Engenharia:** Sincronização multi-dispositivo com prevenção de conflitos via controle de versão atômico (`save_finance_month` em PL/pgSQL). Conta com **15 testes automatizados** cobrindo regras financeiras puras e salvamento assíncrono, executados em CI.
 - **Stack:** React 18, Vite, Tailwind CSS, Supabase (Auth & PostgreSQL com RLS), Node Test Runner, GitHub Actions (CI/CD).
 - 🔗 **Links:** [Acessar aplicação](https://joaoaquino-dev.github.io/soma/) · [Guia de regras e uso](https://github.com/joaoaquino-dev/soma/blob/main/docs/GUIA-DE-USO.md) · [Repositório](https://github.com/joaoaquino-dev/soma)
+
+---
+
+### Outros Projetos Públicos Relevantes
+
+| Projeto | Proposta | Stack principal | Links |
+| --- | --- | --- | --- |
+| **[GuaritaLog](https://github.com/joaoaquino-dev/guarita-log)** | Passagem de turno digital *mobile-first* para vigilantes patrimoniais, com checklist obrigatório e histórico de ocorrências | React 19, TypeScript, Tailwind CSS, Vite | [Demo](https://guarita-log.vercel.app) · [Código](https://github.com/joaoaquino-dev/guarita-log) |
+| **[API REST de Usuários](https://github.com/joaoaquino-dev/node-express-prisma-crud)** | API REST CRUD com persistência em MongoDB via Prisma ORM e deploy em produção (+ front-end em [react-vite-crud](https://github.com/joaoaquino-dev/react-vite-crud)) | Node.js, Express, Prisma, MongoDB | [API](https://node-express-prisma-crud.onrender.com) · [Código](https://github.com/joaoaquino-dev/node-express-prisma-crud) |
 
 ---
 
@@ -57,8 +66,8 @@ Aplicação de gestão orçamentária pessoal em uso diário real há meses. Ger
 | Área | Tecnologias com evidência em projetos |
 |---|---|
 | **Back-end & Dados** | PostgreSQL, Row Level Security (RLS), Supabase, Node.js, Express, Prisma, APIs REST, MongoDB |
-| **Front-end** | React, Vite, Tailwind CSS, JavaScript (ES6+), HTML5, CSS3 |
-| **Qualidade & DevOps** | Testes automatizados (Node test runner), Git, GitHub Actions, Vercel, Render, GitHub Pages |
+| **Front-end** | React, TypeScript, JavaScript (ES6+), Vite, Tailwind CSS, HTML5, CSS3 |
+| **Qualidade & DevOps** | Testes automatizados (Node test runner), ESLint, Git, GitHub Actions (CI/CD), Vercel, Render, GitHub Pages |
 | **Em constante estudo** | Java, Spring Boot, SQL |
 
 ---
