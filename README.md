@@ -39,8 +39,8 @@ Currently deepening my skills in **Java**, **Spring Boot**, and **SQL**.
 ### 1. [Pellum](https://github.com/joaoaquino-dev/pellum) — Plataforma de Gestão para Clínicas de Estética
 Plataforma SaaS multi-tenant para rotina de clínicas: agendamentos, precificação por insumo, controle de estoque com lotes/validade, repasse financeiro e comissões.
 - **Diferencial de Engenharia:** Isolamento estrito entre clínicas usando **PostgreSQL Row Level Security (RLS)** e RPCs transacionais no servidor (Supabase), impedindo acesso cruzado. Controle de concorrência com revisão otimista.
-- **Stack:** JavaScript, HTML/CSS (mobile-first), Supabase Auth, PostgreSQL (RLS & RPCs), Vercel.
-- 🔗 **Links:** [Conhecer a plataforma](https://usepellum.vercel.app/conheca/) · [Estudo de caso para recrutadores](https://github.com/joaoaquino-dev/pellum/blob/main/docs/PORTFOLIO.md) · [Repositório](https://github.com/joaoaquino-dev/pellum)
+- **Stack:** JavaScript, HTML/CSS (mobile-first), Supabase Auth, PostgreSQL (RLS & RPCs), Netlify.
+- 🔗 **Links:** [Conhecer a plataforma](https://usepellum.netlify.app/conheca/) · [Estudo de caso para recrutadores](https://github.com/joaoaquino-dev/pellum/blob/main/docs/PORTFOLIO.md) · [Repositório](https://github.com/joaoaquino-dev/pellum)
 
 ---
 
@@ -67,7 +67,7 @@ Aplicação de gestão orçamentária pessoal em uso diário real há meses. Ger
 |---|---|
 | **Back-end & Dados** | PostgreSQL, Row Level Security (RLS), Supabase, Node.js, Express, Prisma, APIs REST, MongoDB |
 | **Front-end** | React, TypeScript, JavaScript (ES6+), Vite, Tailwind CSS, HTML5, CSS3 |
-| **Qualidade & DevOps** | Testes automatizados (Node test runner), ESLint, Git, GitHub Actions (CI/CD), Vercel, Render, GitHub Pages |
+| **Qualidade & DevOps** | Testes automatizados (Node test runner), ESLint, Git, GitHub Actions (CI/CD), Vercel, Netlify, Render, GitHub Pages |
 | **Em constante estudo** | Java, Spring Boot, SQL |
 
 ---
