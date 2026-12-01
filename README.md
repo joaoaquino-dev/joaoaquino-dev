@@ -19,7 +19,7 @@ I build web applications focusing on business logic, relational databases, and d
 
 Estudo Engenharia de Software na Universidade Estácio de Sá (previsão para 2029) e resido em Brasília, DF. Atualmente sou **Estagiário de TI no DTI do INSS**.
 
-Minha abordagem de desenvolvimento une **engenharia de requisitos, testes e validação de dados**, utilizando IA como aceleradora de implementação. Em vez de clones ou projetos de tutoriais, foco em resolver problemas concretos com banco relacional, políticas de acesso (RLS) e persistência segura.
+Trabalho a partir de **requisitos**, com **regras de negócio testadas**, validação de dados e banco relacional com controle de acesso (RLS). Em vez de clones ou projetos de tutoriais, foco em resolver problemas concretos de pessoas reais.
 
 Atualmente me aprofundando em **Java**, **Spring Boot** e **SQL**.
 
@@ -28,7 +28,7 @@ Atualmente me aprofundando em **Java**, **Spring Boot** e **SQL**.
 
 Software Engineering student at Universidade Estácio de Sá (expected 2029), based in Brasília, Brazil. Currently working as an **IT Intern at DTI, INSS**.
 
-My engineering approach combines **requirements definition, testing, and data integrity**, leveraging AI tools to accelerate implementation. Instead of tutorial clones, I focus on building production-grade web applications with relational databases, row-level security (RLS), and optimistic concurrency.
+I work from **requirements**, with **tested business rules**, data validation, and relational databases with access control (RLS). Instead of tutorial clones, I focus on building production-grade web applications with relational databases, row-level security (RLS), and optimistic concurrency.
 
 Currently deepening my skills in **Java**, **Spring Boot**, and **SQL**.
 
@@ -49,6 +49,18 @@ Aplicação de gestão orçamentária pessoal em uso diário real há meses. Ger
 - **Diferencial de Engenharia:** Sincronização multi-dispositivo com prevenção de conflitos via controle de versão atômico (`save_finance_month` em PL/pgSQL). Conta com **15 testes automatizados** cobrindo regras financeiras puras e salvamento assíncrono, executados em CI.
 - **Stack:** React 18, Vite, Tailwind CSS, Supabase (Auth & PostgreSQL com RLS), Node Test Runner, GitHub Actions (CI/CD).
 - 🔗 **Links:** [Acessar aplicação](https://joaoaquino-dev.github.io/soma/) · [Guia de regras e uso](https://github.com/joaoaquino-dev/soma/blob/main/docs/GUIA-DE-USO.md) · [Repositório](https://github.com/joaoaquino-dev/soma)
+
+---
+
+### 3. [Studio Dinha Aquino](https://github.com/joaoaquino-dev/studio-dinha-aquino) — Agendamento Online para Estúdio
+Agendamento online *mobile-first* e painel administrativo para um estúdio real em uso.
+- **Stack:** React, TypeScript, Vite, Tailwind CSS, Supabase.
+- 🔗 **Links:** [Repositório](https://github.com/joaoaquino-dev/studio-dinha-aquino)
+
+---
+
+### Em construção: Java
+Estou construindo uma API REST em **Java + Spring Boot** com PostgreSQL, testes automatizados e CI. O link entra aqui assim que a primeira versão estiver publicada.
 
 ---
 
