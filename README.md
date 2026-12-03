@@ -2,14 +2,14 @@
 
 **Graduando em Engenharia de Software · Back-end e Full Stack**
 
-Construo aplicações web com foco em regras de negócio, dados relacionais e segurança (PostgreSQL, RLS e Node.js/React).
+Construo aplicações web e ferramentas de engenharia com foco em regras de negócio, dados relacionais e segurança (PostgreSQL, SQLite, RLS e Node.js/React).
 
 <details>
 <summary><b>English</b></summary>
 
 **Software Engineering student · Back-end and Full Stack**
 
-I build web applications focusing on business logic, relational databases, and data isolation (PostgreSQL, RLS, Node.js/React).
+I build web applications and developer tools focusing on business logic, relational databases, and security (PostgreSQL, SQLite, RLS, Node.js/React).
 
 </details>
 
@@ -52,7 +52,15 @@ Aplicação de gestão orçamentária pessoal em uso diário real há meses. Ger
 
 ---
 
-### 3. [Studio Dinha Aquino](https://github.com/joaoaquino-dev/studio-dinha-aquino) — Agendamento Online para Estúdio
+### 3. [Aquino Code](https://github.com/joaoaquino-dev/aquinos-hub) — App Desktop Local de IA (Claude Code + Antigravity)
+Interface desktop local que reúne **Claude Code** e **Antigravity (Gemini)** em uma única janela — com projetos por pasta, aprovação granular com diff visual, painel de artefatos com preview isolado, navegador controlado pela IA e histórico em SQLite.
+- **Diferencial de Engenharia:** Construído em **Node.js 22+ puro com zero dependências npm** (`node:http`, `node:sqlite`, `node:child_process`, `node:zlib`, `node:test`). Integra CLIs via protocolos estruturados (`stream-json` e ACP/JSON-RPC sobre `stdio`), inclui servidor **MCP** próprio + automação via **CDP**, proteção contra DNS rebinding/CSRF/XSS e **80 testes automatizados** rodando em CI.
+- **Stack:** Node.js 22+, SQLite (`node:sqlite`), JavaScript (ES Modules), HTML/CSS, SSE, CDP/MCP, PowerShell, GitHub Actions (CI).
+- 🔗 **Links:** [Repositório e arquitetura](https://github.com/joaoaquino-dev/aquinos-hub)
+
+---
+
+### 4. [Studio Dinha Aquino](https://github.com/joaoaquino-dev/studio-dinha-aquino) — Agendamento Online para Estúdio
 Agendamento online *mobile-first* e painel administrativo para um estúdio real em uso.
 - **Stack:** React, TypeScript, Vite, Tailwind CSS, Supabase.
 - 🔗 **Links:** [Repositório](https://github.com/joaoaquino-dev/studio-dinha-aquino)
@@ -77,7 +85,7 @@ Estou construindo uma API REST em **Java + Spring Boot** com PostgreSQL, testes 
 
 | Área | Tecnologias com evidência em projetos |
 |---|---|
-| **Back-end & Dados** | PostgreSQL, Row Level Security (RLS), Supabase, Node.js, Express, Prisma, APIs REST, MongoDB |
+| **Back-end & Dados** | PostgreSQL, Row Level Security (RLS), SQLite, Supabase, Node.js, Express, Prisma, APIs REST, SSE, MongoDB |
 | **Front-end** | React, TypeScript, JavaScript (ES6+), Vite, Tailwind CSS, HTML5, CSS3 |
 | **Qualidade & DevOps** | Testes automatizados (Node test runner), ESLint, Git, GitHub Actions (CI/CD), Vercel, Netlify, Render, GitHub Pages |
 | **Em constante estudo** | Java, Spring Boot, SQL |
