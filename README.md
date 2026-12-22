@@ -86,4 +86,4 @@ Meu projeto para aprender **Java e Spring Boot** na prática. Vai buscar licita�
 | **Banco de dados** | PostgreSQL, Supabase, SQLite, MongoDB |
 | **Front-end** | React, TypeScript, JavaScript, Tailwind CSS, Vite, HTML5, CSS3 |
 | **Ferramentas** | Git, GitHub Actions, testes automatizados, Docker, Claude Code, SDD (Spec Driven Development) |
-| **Estudando** | Java, Spring Boot, Next.js |
+| **Aprendendo na prática** | PHP e Laravel (no INSS), Java e Spring Boot (no Radar de Licitações), Next.js |
