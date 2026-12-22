@@ -10,7 +10,7 @@ Construo aplicações web e ferramentas de engenharia com foco em regras de neg�
 
 ## Sobre mim
 
-Estudante de Engenharia de Software na Universidade Estácio de Sá (previsão para 2029) e **Estagiário de TI no INSS**, onde lidero a **revisão de código** e o processo de desenvolvimento de um sistema web interno de gestão de contratos, em equipe de três pessoas.
+Estudante de Engenharia de Software na Universidade Estácio de Sá (previsão para 2029) e **Estagiário de TI no INSS**, onde atuo no **desenvolvimento** e na **revisão de código** de um sistema web interno de gestão de contratos, em equipe de três pessoas.
 
 Trabalho a partir de **requisitos**, com regras de negócio testadas, validação de dados no servidor e banco relacional com controle de acesso. Meus projetos partem de problemas concretos de pessoas reais e estão publicados.
 
@@ -21,7 +21,7 @@ Disponível para oportunidades de **estágio e nível júnior** em back-end ou f
 
 **Software Engineering student · Back-end and Full Stack**
 
-Software Engineering student at Universidade Estácio de Sá (expected 2029) and **IT Intern at INSS**, Brazil's social security agency, where I lead **code review** and the development process of an internal contract management system, in a team of three.
+Software Engineering student at Universidade Estácio de Sá (expected 2029) and **IT Intern at INSS**, Brazil's social security agency, where I work on the **development** and **code review** of an internal contract management system, in a team of three.
 
 I work from **requirements**, with tested business rules, server-side data validation, and relational databases with access control. My projects solve concrete problems for real people and are publicly available.
 
