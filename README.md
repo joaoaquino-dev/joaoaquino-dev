@@ -1,8 +1,8 @@
 # João Aquino
 
-**Desenvolvedor Full Stack Júnior** · React, TypeScript, Node.js, PHP e PostgreSQL
+**Desenvolvedor Full Stack Júnior** · React, TypeScript, Node.js e PostgreSQL
 
-Estagiário de TI no INSS, onde lidero a revisão de código de um sistema web interno em Laravel e PostgreSQL. Por conta própria, crio e coloco no ar aplicações completas, da interface ao banco de dados.
+Estagiário de TI no INSS, onde lidero a revisão de código de um sistema web interno. Por conta própria, crio e coloco no ar aplicações completas, da interface ao banco de dados.
 
 📍 Brasília, DF · 🎓 Engenharia de Software na Estácio (previsão 2029) · 💼 **Aberto a vagas de estágio e júnior**, back-end ou full stack
 
@@ -11,9 +11,9 @@ Estagiário de TI no INSS, onde lidero a revisão de código de um sistema web i
 <details>
 <summary><b>English</b></summary>
 
-**Junior Full Stack Developer** · React, TypeScript, Node.js, PHP and PostgreSQL
+**Junior Full Stack Developer** · React, TypeScript, Node.js and PostgreSQL
 
-IT intern at INSS (Brazil's social security agency), where I lead code review for an internal web system built with Laravel and PostgreSQL. On my own, I build and ship complete applications, from the interface to the database: a management SaaS for beauty clinics, an online booking system for a real studio, a local desktop AI app and a personal finance planner.
+IT intern at INSS (Brazil's social security agency), where I lead code review for an internal web system. On my own, I build and ship complete applications, from the interface to the database: a management SaaS for beauty clinics, an online booking system for a real studio, a local desktop AI app and a personal finance planner.
 
 Software Engineering student at Estácio (expected 2029), based in Brasília, Brazil. Open to internship and junior roles, back-end or full stack.
 
@@ -82,7 +82,7 @@ Meu projeto para aprender **Java e Spring Boot** na prática. Vai buscar licita�
 
 | | |
 |---|---|
-| **Back-end** | Node.js, Express, Prisma, APIs REST, PHP, Laravel |
+| **Back-end** | Node.js, Express, Prisma, APIs REST |
 | **Banco de dados** | PostgreSQL, Supabase, SQLite, MongoDB |
 | **Front-end** | React, TypeScript, JavaScript, Tailwind CSS, Vite, HTML5, CSS3 |
 | **Ferramentas** | Git, GitHub Actions, testes automatizados, Docker, Claude Code, SDD (Spec Driven Development) |
