@@ -1,89 +1,97 @@
 # João Aquino
 
-**Desenvolvedor Full Stack Júnior** · React, TypeScript, Node.js e PostgreSQL
+**Graduando em Engenharia de Software · Back-end e Full Stack**
 
-Estagiário de TI no INSS, onde lidero a revisão de código de um sistema web interno. Por conta própria, crio e coloco no ar aplicações completas, da interface ao banco de dados.
+Construo aplicações web e ferramentas de engenharia com foco em regras de negócio, dados relacionais e segurança.
 
-📍 Brasília, DF · 🎓 Engenharia de Software na Estácio (previsão 2029) · 💼 **Aberto a vagas de estágio e júnior**, back-end ou full stack
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-aquino-dev) · [joaoaquino.dev@outlook.com](mailto:joaoaquino.dev@outlook.com) · Brasília, DF
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/jo%C3%A3o-aquino-dev) [![E-mail](https://img.shields.io/badge/E--mail-joaoaquino.dev%40outlook.com-333333?style=flat-square)](mailto:joaoaquino.dev@outlook.com)
+---
+
+## Sobre mim
+
+Estudante de Engenharia de Software na Universidade Estácio de Sá (previsão para 2029) e **Estagiário de TI no INSS**, onde lidero a **revisão de código** e o processo de desenvolvimento de um sistema web interno de gestão de contratos, em equipe de três pessoas.
+
+Trabalho a partir de **requisitos**, com regras de negócio testadas, validação de dados no servidor e banco relacional com controle de acesso. Meus projetos partem de problemas concretos de pessoas reais e estão publicados.
+
+Disponível para oportunidades de **estágio e nível júnior** em back-end ou full stack.
 
 <details>
-<summary><b>English</b></summary>
+<summary><b>About me (English)</b></summary>
 
-**Junior Full Stack Developer** · React, TypeScript, Node.js and PostgreSQL
+**Software Engineering student · Back-end and Full Stack**
 
-IT intern at INSS (Brazil's social security agency), where I lead code review for an internal web system. On my own, I build and ship complete applications, from the interface to the database: a management SaaS for beauty clinics, an online booking system for a real studio, a local desktop AI app and a personal finance planner.
+Software Engineering student at Universidade Estácio de Sá (expected 2029) and **IT Intern at INSS**, Brazil's social security agency, where I lead **code review** and the development process of an internal contract management system, in a team of three.
 
-Software Engineering student at Estácio (expected 2029), based in Brasília, Brazil. Open to internship and junior roles, back-end or full stack.
+I work from **requirements**, with tested business rules, server-side data validation, and relational databases with access control. My projects solve concrete problems for real people and are publicly available.
+
+Open to **internship and junior** opportunities in back-end or full stack development.
 
 </details>
 
-## Projetos
+## Projetos em Destaque
 
-### [Studio Dinha Aquino](https://github.com/joaoaquino-dev/studio-dinha-aquino): agendamento online para um estúdio de beleza real
+### 1. [Pellum](https://github.com/joaoaquino-dev/pellum) | Plataforma de Gestão para Clínicas de Estética
+Plataforma SaaS multi-tenant em fase de testes, voltada à rotina de clínicas: agendamentos, precificação por insumo, controle de estoque com lotes/validade, repasse financeiro e comissões.
+- **Diferencial de Engenharia:** Isolamento estrito entre clínicas usando **PostgreSQL Row Level Security (RLS)** e RPCs transacionais no servidor (Supabase), impedindo acesso cruzado. Controle de concorrência com revisão otimista.
+- **Stack:** JavaScript, HTML/CSS (mobile-first), Supabase Auth, PostgreSQL (RLS & RPCs), Netlify.
+- **Links:** [Conhecer a plataforma](https://usepellum.netlify.app/conheca/) · [Estudo de caso para recrutadores](https://github.com/joaoaquino-dev/pellum/blob/main/docs/PORTFOLIO.md) · [Repositório](https://github.com/joaoaquino-dev/pellum)
 
-A cliente escolhe o procedimento e o horário, paga o sinal com Pix Copia e Cola e confirma pelo WhatsApp. O estúdio cuida de tudo por um painel administrativo.
+---
 
-- As reservas são validadas no servidor, então duas clientes não conseguem marcar o mesmo horário.
-- React, TypeScript, Tailwind CSS, Supabase, Vitest e GitHub Actions.
+### 2. [Soma](https://github.com/joaoaquino-dev/soma) | Planejamento Financeiro Pessoal Mensal
+Aplicação de gestão orçamentária pessoal em uso diário real há meses. Gerencia rendas fixas/variáveis, faturas de cartão com projeção de parcelas para 6 meses e transição automática entre meses, com lançamento de gastos por foto ou texto via API do Gemini.
+- **Diferencial de Engenharia:** Sincronização multi-dispositivo com prevenção de conflitos via controle de versão atômico (`save_finance_month` em PL/pgSQL). Regras financeiras e salvamento cobertos por testes automatizados em CI.
+- **Stack:** React 18, Vite, Tailwind CSS, Supabase (Auth & PostgreSQL com RLS), Node Test Runner, GitHub Actions (CI/CD).
+- **Links:** [Acessar aplicação](https://joaoaquino-dev.github.io/soma/) · [Guia de regras e uso](https://github.com/joaoaquino-dev/soma/blob/main/docs/GUIA-DE-USO.md) · [Repositório](https://github.com/joaoaquino-dev/soma)
 
-**[Ver no ar](https://studio-dinha-aquino.vercel.app)** · [Código](https://github.com/joaoaquino-dev/studio-dinha-aquino)
+---
 
-### [Pellum](https://github.com/joaoaquino-dev/pellum): gestão para clínicas de estética
+### 3. [Aquino Code](https://github.com/joaoaquino-dev/aquinos-hub) | App Desktop Local de IA
+Aplicação local para Windows que reúne **Claude Code**, **Antigravity (Gemini)** e **Codex (ChatGPT)** em uma única interface, com projetos por pasta, memória compartilhada entre as IAs, aprovação de alterações com diff visual e navegador integrado.
+- **Diferencial de Engenharia:** Construído em **Node.js puro, com zero dependências npm**. Integra os CLIs por protocolos estruturados (`stream-json` e JSON-RPC sobre `stdio`), com servidor **MCP** próprio, automação de navegador via **CDP** e mais de **130 testes automatizados** em CI.
+- **Stack:** Node.js 22+, SQLite, JavaScript (ES Modules), HTML/CSS, SSE, MCP, CDP, PowerShell, GitHub Actions.
+- **Links:** [Repositório e arquitetura](https://github.com/joaoaquino-dev/aquinos-hub)
 
-SaaS em fase de testes, com agenda, precificação por insumo, estoque por lote e validade e financeiro.
+---
 
-- Uma clínica nunca vê os dados da outra: o isolamento é feito no próprio banco, com Row Level Security e funções no PostgreSQL.
-- JavaScript, HTML, CSS, Supabase, PostgreSQL e Netlify.
+### 4. [Studio Dinha Aquino](https://github.com/joaoaquino-dev/studio-dinha-aquino) | Agendamento Online para Estúdio de Beleza
+Agendamento *mobile-first* e painel administrativo de um estúdio real. A cliente escolhe os procedimentos e o horário e paga o sinal com Pix Copia e Cola.
+- **Diferencial de Engenharia:** Validação das reservas no servidor, com proteção contra dois agendamentos no mesmo horário. Testes automatizados com Vitest em CI.
+- **Stack:** React 19, TypeScript, Vite, Tailwind CSS, Supabase, Vitest, GitHub Actions.
+- **Links:** [Acessar aplicação](https://studio-dinha-aquino.vercel.app) · [Repositório](https://github.com/joaoaquino-dev/studio-dinha-aquino)
 
-**[Conhecer](https://usepellum.netlify.app/conheca/)** · [Estudo de caso](https://github.com/joaoaquino-dev/pellum/blob/main/docs/PORTFOLIO.md) · [Código](https://github.com/joaoaquino-dev/pellum)
+---
 
-### [Aquino Code](https://github.com/joaoaquino-dev/aquinos-hub): Claude Code, Antigravity e Codex em um só app
+### Em desenvolvimento: [Radar de Licitações](https://github.com/joaoaquino-dev/radar-licitacoes)
+Serviço back-end em **Java 21 e Spring Boot** para monitorar licitações públicas pela API oficial do PNCP. A ingestão de dados está em desenvolvimento; busca e alertas são as próximas fases.
+- **Stack:** Java 21, Spring Boot, PostgreSQL, Flyway, Testcontainers, Docker, GitHub Actions.
+- **Links:** [Repositório](https://github.com/joaoaquino-dev/radar-licitacoes)
 
-App local para Windows que reúne três IAs de programação, com projetos por pasta e memória compartilhada entre elas. Nada é alterado sem eu ver o diff e aprovar.
+---
 
-- Node.js puro, sem nenhuma dependência npm: servidor, SQLite, servidor MCP próprio e controle do navegador via CDP.
-- Mais de 130 testes automatizados, executados em CI.
+### Outros Projetos Públicos Relevantes
 
-[Código e arquitetura](https://github.com/joaoaquino-dev/aquinos-hub)
+| Projeto | Proposta | Stack principal | Links |
+| --- | --- | --- | --- |
+| **[GuaritaLog](https://github.com/joaoaquino-dev/guarita-log)** | Passagem de turno digital *mobile-first* para vigilantes patrimoniais, com checklist obrigatório e histórico de ocorrências | React 19, TypeScript, Tailwind CSS, Vite | [Demo](https://guarita-log.vercel.app) · [Código](https://github.com/joaoaquino-dev/guarita-log) |
+| **[API REST de Usuários](https://github.com/joaoaquino-dev/node-express-prisma-crud)** | API REST CRUD com persistência em MongoDB via Prisma ORM e deploy em produção (+ front-end em [react-vite-crud](https://github.com/joaoaquino-dev/react-vite-crud)) | Node.js, Express, Prisma, MongoDB | [API](https://node-express-prisma-crud.onrender.com) · [Código](https://github.com/joaoaquino-dev/node-express-prisma-crud) |
 
-### [Soma](https://github.com/joaoaquino-dev/soma): planejamento financeiro mensal
+---
 
-Uso todo dia para organizar rendas, contas e parcelas do cartão.
+## Competências Técnicas
 
-- Sincroniza celular e computador sem que um apague o que foi salvo no outro, com controle de versão no PostgreSQL.
-- Lançamento de gastos por foto ou texto, com a API do Gemini.
-- React, Tailwind CSS, Supabase e GitHub Actions.
-
-**[Abrir o app](https://joaoaquino-dev.github.io/soma/)** · [Código](https://github.com/joaoaquino-dev/soma)
-
-<table>
-  <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/joaoaquino-dev/studio-dinha-aquino/main/docs/screenshots/inicio-desktop.png" alt="Página inicial do Studio Dinha Aquino, com botão para reservar horário"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/joaoaquino-dev/aquinos-hub/main/docs/aprovacao.jpg" alt="Aquino Code mostrando o diff de uma alteração e os botões para permitir ou negar"></td>
-  </tr>
-  <tr>
-    <td align="center"><sub>Studio Dinha Aquino</sub></td>
-    <td align="center"><sub>Aquino Code: aprovação com diff</sub></td>
-  </tr>
-</table>
-
-### Em construção: [Radar de Licitações](https://github.com/joaoaquino-dev/radar-licitacoes)
-
-Meu projeto para aprender **Java e Spring Boot** na prática. Vai buscar licitações na API pública do PNCP e avisar pequenos fornecedores. A base está pronta e a coleta dos editais está em andamento, com testes de integração em PostgreSQL real.
-
-### Outros
-
-- [GuaritaLog](https://github.com/joaoaquino-dev/guarita-log): passagem de turno digital para vigilantes, em React e TypeScript. [Ver no ar](https://guarita-log.vercel.app)
-- [API REST de usuários](https://github.com/joaoaquino-dev/node-express-prisma-crud): projeto de estudo com Node.js, Express, Prisma e MongoDB, com [interface em React](https://github.com/joaoaquino-dev/react-vite-crud).
-
-## Tecnologias
-
-| | |
+| Área | Tecnologias com evidência em projetos |
 |---|---|
-| **Back-end** | Node.js, Express, Prisma, APIs REST |
-| **Banco de dados** | PostgreSQL, Supabase, SQLite, MongoDB |
-| **Front-end** | React, TypeScript, JavaScript, Tailwind CSS, Vite, HTML5, CSS3 |
-| **Ferramentas** | Git, GitHub Actions, testes automatizados, Docker, Claude Code, SDD (Spec Driven Development) |
-| **Aprendendo na prática** | PHP e Laravel (no INSS), Java e Spring Boot (no Radar de Licitações), Next.js |
+| **Back-end & Dados** | PostgreSQL, Row Level Security (RLS), SQLite, Supabase, Node.js, Express, Prisma, APIs REST, SSE, MongoDB |
+| **Front-end** | React, TypeScript, JavaScript (ES6+), Vite, Tailwind CSS, HTML5, CSS3 |
+| **Qualidade & DevOps** | Testes automatizados (Node test runner, Vitest), ESLint, Git, GitHub Actions (CI/CD), Docker, Vercel, Netlify, Render, GitHub Pages |
+| **Desenvolvimento com IA** | Claude Code, Antigravity, Codex, SDD (Spec Driven Development) |
+| **Em aprendizado, com uso em projetos** | PHP e Laravel (INSS), Java e Spring Boot (Radar de Licitações) |
+
+---
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/joão-aquino-dev](https://www.linkedin.com/in/jo%C3%A3o-aquino-dev)
+- E-mail: [joaoaquino.dev@outlook.com](mailto:joaoaquino.dev@outlook.com)
